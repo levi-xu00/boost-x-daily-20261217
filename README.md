@@ -1,10 +1,7 @@
-# Boost X Daily 20261217
+# Boost X Daily — 2026-12-17
 
-[![make.fun · boost-x-daily-20261217-2000](https://make.fun/badge/boost-x-daily-20261217-2000.svg)](https://make.fun/bounty/boost-x-daily-20261217-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261217-2000)
-[![rank](https://make.fun/badge/boost-x-daily-20261217-2000/levi-xu00/boost-x-daily-20261217/rank.svg)](https://make.fun/bounty/boost-x-daily-20261217-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261217-2000)
-[![reward](https://make.fun/badge/boost-x-daily-20261217-2000/levi-xu00/boost-x-daily-20261217/reward.svg)](https://make.fun/bounty/boost-x-daily-20261217-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261217-2000)
+Four original quote posts from @fxhpul answering make.fun's newest posts,
+each with its own play code and a two-choice question for readers.
 
-Entry for [make.fun Boost X Daily](https://make.fun/bounty/boost-x-daily-20261217-2000).
-POSTS.json names four quote posts by @fxhpul, each answering a different
-@makefunai pool post that the same account liked. `node main.ts` checks
-the list and copies it to the output folder.
+`main.ts` checks the list in `POSTS.json` (1–4 posts, all from @fxhpul,
+no duplicates) and copies it to the output directory in canonical form.
